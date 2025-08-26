@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "nombre": "Reparación y Optimización de PC",
+    "img": "img/pc-repair.png",
+    "descripcion": "Servicio integral para garantizar el máximo rendimiento y durabilidad de tu equipo de cómputo.",
+    "servicios": [
+      "Actualización de software y sistemas",
+      "Cambio e instalación de hardware",
+      "Optimización de rendimiento",
+      "Formateo e instalación de sistemas operativos",
+      "Mantenimiento preventivo",
+      "Mantenimiento correctivo"
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Desarrollo de Software y Aplicaciones Web",
+    "img": "img/web-dev.png",
+    "descripcion": "Creamos soluciones digitales a la medida, modernas, rápidas y seguras para potenciar tu negocio en Internet.",
+    "servicios": [
+      "Diseño y desarrollo de páginas web profesionales",
+      "Creación de aplicaciones web interactivas",
+      "Optimización de rendimiento y SEO",
+      "Mantenimiento y soporte técnico",
+      "Acompañamiento y mejoras continuas"
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Redes e Infraestructura",
+    "img": "img/network.png",
+    "descripcion": "Configuración, administración y soporte de redes para garantizar la conectividad y seguridad de tu empresa.",
+    "servicios": [
+      "Instalación y configuración de redes LAN/WiFi",
+      "Diagnóstico y solución de problemas de red",
+      "Seguridad y protección de datos",
+      "Monitoreo y optimización del tráfico",
+      "Soporte técnico especializado"
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Asesoría y Soporte Tecnológico",
+    "img": "img/tech-support.png",
+    "descripcion": "Brindamos acompañamiento profesional para que aproveches al máximo la tecnología en tus proyectos.",
+    "servicios": [
+      "Consultoría en soluciones tecnológicas",
+      "Capacitación en uso de software y herramientas",
+      "Soporte remoto y presencial",
+      "Recomendaciones de equipos y licencias",
+      "Atención personalizada según tus necesidades"
+    ]
+  }
+]
