@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Audífonos Inalámbricos",
+    "descripcion": "Audífonos Bluetooth con cancelación de ruido y micrófono integrado.",
+    "categoria": "Audio",
+    "marca": "Sony",
+    "img": "img/audífonos.png"
+  },
+  {
+    "id": 2,
+    "nombre": "Cable de Red Cat6",
+    "descripcion": "Cable Ethernet de alta velocidad 1.5m para conexiones estables.",
+    "categoria": "Accesorios",
+    "marca": "TP-Link",
+    "img": "img/Cable.png"
+  },
+  {
+    "id": 3,
+    "nombre": "Cargador Rápido USB-C",
+    "descripcion": "Cargador de 25W compatible con celulares y laptops.",
+    "categoria": "Energía",
+    "marca": "Samsung",
+    "img": "img/cargador.png"
+  },
+  {
+    "id": 4,
+    "nombre": "Cámara Web Full HD",
+    "descripcion": "Cámara 1080p con micrófono incorporado ideal para videollamadas.",
+    "categoria": "Video",
+    "marca": "Logitech",
+    "img": "img/camara.png"
+  },
+  {
+    "id": 5,
+    "nombre": "Micrófono Condensador USB",
+    "descripcion": "Micrófono profesional para streaming y grabación.",
+    "categoria": "Audio",
+    "marca": "Blue Yeti",
+    "img": "img/microfono.png"
+  },
+  {
+    "id": 6,
+    "nombre": "Disco Duro Externo 1TB",
+    "descripcion": "Almacenamiento portátil de alta velocidad y resistencia.",
+    "categoria": "Almacenamiento",
+    "marca": "Seagate",
+    "img": "img/disco-duro.png"
+  },
+  {
+    "id": 7,
+    "nombre": "Caja para Disco Duro",
+    "descripcion": "Carcasa USB 3.0 para discos duros de 2.5''.",
+    "categoria": "Accesorios",
+    "marca": "Orico",
+    "img": "img/caja-disco.png"
+  },
+  {
+    "id": 8,
+    "nombre": "Smartwatch Deportivo",
+    "descripcion": "Reloj inteligente con monitor de ritmo cardíaco y GPS.",
+    "categoria": "Wearables",
+    "marca": "Xiaomi",
+    "img": "img/smartwatch.png"
+  },
+  {
+    "id": 9,
+    "nombre": "Teclado Mecánico RGB",
+    "descripcion": "Teclado gamer retroiluminado con switches azules.",
+    "categoria": "Periféricos",
+    "marca": "Redragon",
+    "img": "img/teclado.png"
+  },
+  {
+    "id": 10,
+    "nombre": "Mouse Gamer Inalámbrico",
+    "descripcion": "Mouse inalámbrico ergonómico con DPI ajustable.",
+    "categoria": "Periféricos",
+    "marca": "Razer",
+    "img": "img/mouse.png"
+  }
+]

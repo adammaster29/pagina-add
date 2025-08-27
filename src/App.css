@@ -288,3 +288,33 @@ button {
   padding: 10px;
   cursor: pointer;
 }
+
+
+/* productos */
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  gap: 8px;
+}
+
+.pagination button {
+  border: none;
+  background: #f0f0f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.pagination button:hover {
+  background: #dcdcdc;
+}
+
+.pagination .active {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+}
